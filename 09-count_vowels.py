@@ -4,7 +4,6 @@
 v = "hello world"
 count = 0
 
-
 for i in v[0:]:
     if i.lower() in "aeiou":
         count += 1

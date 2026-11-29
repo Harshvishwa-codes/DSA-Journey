@@ -1,5 +1,6 @@
 # 08
 # Add: max sum of k consecutive elements using sliding window
+
 a = [2, 1, 5, 1, 3, 2]
 k = 3
 max_sum = 0
